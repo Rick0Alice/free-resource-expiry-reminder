@@ -1,0 +1,5 @@
+[
+  {"name": "example-domain", "type": "domain", "expiry": "2027-12-27", "remind_days_before": 30},
+  {"name": "example-server", "type": "server", "expiry": "2027-05-15", "remind_days_before": 30},
+  {"name": "example-plan", "type": "plan", "expiry": "2027-01-25", "remind_days_before": 7}
+]
